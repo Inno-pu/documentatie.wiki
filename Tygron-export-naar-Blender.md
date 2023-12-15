@@ -7,7 +7,9 @@ In deze handleiding behandelen we twee manieren van het exporteren van blender f
 
 We beginnen hieronder met de standaard manier van exporteren naar unity.
 ![image](https://github.com/Inno-pu/documentatie/assets/129980394/a2607733-55c8-47e1-9111-f1e64c79fd72)
+
 Dit zou moeten lijken op uw start situatie waarbij er een object of plane staat in de blender applicatie die naar unity geëxporteerd moet worden
+
 
 
 
@@ -33,16 +35,25 @@ Klik daarna rechts van pathmode op het aangewezen icoon dit zorgt ervoor dat de 
 
 Export nu het bestand doormiddel van de knop onderin: Export FBX.
 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/ecdd6ff3-41a8-4894-8f0e-7400db8683c7)
 
 
 Open nu je unityhub omgeving en open een nieuw project.
 
 Klik op uw rechtermuis knop en ga naar “Import new asset”
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/80325be1-15cd-437d-b8d6-2fa4f7271011)
+
 
 Nadat het object of de object in unityhub staan klik onderin het menu op het geïmporteerde object.
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/62f5efca-993b-4d62-916c-3287c1c42af3)
+
 
 
 Ga daarna in het menu rechts in het scherm naar materials and klik eerst Extract textures en daarna extract materials. 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/9918c744-1eaf-4826-b4e6-f35279ce8824)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 De andere optie en de optie voor ons project is gebruiken van het script dat is gemaakt door Jippe Heijnen.
 Hieronder is uitgelegd hoe je dit script hoort te gebruiken in betrekking tot google 3d tiles.
 
