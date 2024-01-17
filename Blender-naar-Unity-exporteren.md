@@ -61,31 +61,45 @@ Het script is te vinden op de github van Jippe Heijnen download de code en extra
 Open daarna de map en ga naar blender kopieer hier de main.py en ga naar:
 C:\Program Files\Blender Foundation\Blender 3.6\3.6\scripts en plak daar de main.py bij.
 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/7f7f36f3-4b5b-4891-baaf-880616dbcec3)
+
+
 
 
 Open nu Blender.
 Open je gewenste project en ga daarna bovenin in het menu naar scripting en klik op open.
 Zoek daar de extracted map en open de main.py 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/2502a041-2659-4e83-a3f7-82bca8a0736a)
+
+
 Zodra het main.py bestand is ingeladen kan je bovenin op de play knop klikken om het bestand te laten runnen. 
 Als verificatie kan je linksonder de checkmark zien van blender dat het script is uitgevoerd.
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/6d0fc60d-b5c2-4d0a-bd6a-9b6ebb243cf7)
+
 
 
 Selecteer nu alle of de gewilde objecten via het menu rechts in beeld.
 Je kan objecten selecteren door het bovenste object aan te klikken en met shiftklik het onderste object in rijtje aan te klikken. 
 Als je de juiste objecten hebt geselecteerd klik je bovenin met rechtermuis klik op object en kies je de optie Covert materials.
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/bb8d0bda-26c6-4fe0-9600-fa23d1156990)
+
 
 
 Je zal waarschijnlijk de object al zien veranderen van kleur en misschien ook vorm maar voor een extra controle kan je de console openen.
 Je opent de console door bovenin op window te klikken en dan toggle console.
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/ec2440a0-1ccb-4cd4-9c71-07fa5654c64d)
 
 
 -- Sla nu eerst het document op als .blend file
 Zodat de export goed verloopt is het belangrijk dat je via file -> External Data -> Unpack Resources aanklikt.
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/de84327a-ccc6-4071-8c82-46ed66b1f015)
+
 
 
  
 Nadat je dezelfde export stappen hebt gevolgd zoals eerder aangegeven kanje terug naar Unity waar je in het menu bij assets een nieuwe map aanmaakt met de naam “Editor” let hierbij op de hoofdletter E.
- 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/f552a2f3-74e2-46b9-a0d7-ef87e4fe28ca)
+
 
 
 
