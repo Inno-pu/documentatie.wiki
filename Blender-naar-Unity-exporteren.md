@@ -87,26 +87,36 @@ Als je de juiste objecten hebt geselecteerd klik je bovenin met rechtermuis klik
 
 Je zal waarschijnlijk de object al zien veranderen van kleur en misschien ook vorm maar voor een extra controle kan je de console openen.
 Je opent de console door bovenin op window te klikken en dan toggle console.
+
 ![image](https://github.com/Inno-pu/documentatie/assets/129980394/ec2440a0-1ccb-4cd4-9c71-07fa5654c64d)
 
 
 -- Sla nu eerst het document op als .blend file
 Zodat de export goed verloopt is het belangrijk dat je via file -> External Data -> Unpack Resources aanklikt.
+
 ![image](https://github.com/Inno-pu/documentatie/assets/129980394/de84327a-ccc6-4071-8c82-46ed66b1f015)
 
 
 
  
 Nadat je dezelfde export stappen hebt gevolgd zoals eerder aangegeven kanje terug naar Unity waar je in het menu bij assets een nieuwe map aanmaakt met de naam “Editor” let hierbij op de hoofdletter E.
-![image](https://github.com/Inno-pu/documentatie/assets/129980394/f552a2f3-74e2-46b9-a0d7-ef87e4fe28ca)
 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/f552a2f3-74e2-46b9-a0d7-ef87e4fe28ca)
 
 
 
 
 In deze map plaats je de shardersfix.cs vanuit dezelfde github map als main.py alleen moet je dit keer naar de Unity map.
 
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/d37774c9-d7f9-4db6-9361-02bc301153b5)
+
+
 
 Nadat je de blender tiles in Unity hebt staan en de materials en textures uitgepakt hebt en de shaderfix hebt toegevoegd kan je in de menubalk bovenin bij tools op fix shaders klikken.
+
+![image](https://github.com/Inno-pu/documentatie/assets/129980394/7197a7d7-1be3-439b-adcb-23bd7d6bdb82)
+
+
+
 
 
