@@ -11,6 +11,7 @@ Nadat je jouw Tygron-project hebt aangemaakt, ga je naar het tabblad "File". Hie
 
 
  
+
 Je krijgt het scherm zoals hieronder weergegeven te zien (zonder dat het filter al is ingevuld met Amersfoort). Vul nu zelf "Amersfoort" in het filter in en het kan even duren voordat je resultaten krijgt. Klik vervolgens op "Amersfoort/RD New" met de EPSG-code 28992 bij de resultaten.
 - Klik op "OK" om het tabblad te sluiten.
 
