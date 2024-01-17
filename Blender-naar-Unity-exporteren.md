@@ -15,6 +15,7 @@ Dit zou moeten lijken op uw start situatie waarbij er een object of plane staat 
 
 Klik binnen uw project op file en ga daarna via Export naar FBX.
 Wij kiezen hier voor FBX omdat deze extensie geaccepteerd is door unity.
+
 ![image](https://github.com/Inno-pu/documentatie/assets/129980394/0798361b-96c2-45c2-a7d0-953df008cb95)
 
 
